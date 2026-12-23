@@ -1,2 +1,4 @@
 # my-portfolio
-My portfolio from Hack Club's Phantom!
+My personal portfolio for Hack Club, built with html and tailwind
+-A tiny bit about me
+-How to contact me
